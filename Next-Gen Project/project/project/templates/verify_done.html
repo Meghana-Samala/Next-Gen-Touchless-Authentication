@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block body %}
+<div class="box mt-5 center">
+  <div class="header" style="justify-content:center">
+    <div class="logo">P</div>
+    <div style="text-align:center">
+      <h3 class="title">You're all set</h3>
+      <p class="subtitle">Scan this QR in your authenticator app and save the backup secret.</p>
+    </div>
+  </div>
+
+  <div class="qr-wrap">
+    <img src="data:image/png;base64,{{ qr_code }}" alt="QR code">
+    <div class="small">Secret: <code>{{ secret }}</code></div>
+    <a class="btn-accent" href="/login">Go to Login</a>
+  </div>
+</div>
+{% endblock %}

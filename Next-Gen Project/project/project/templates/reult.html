@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block body %}
+<div class="box">
+  <h3>Exam Result</h3>
+  <p>Your Score: <b>{{ score }}/{{ total }}</b></p>
+  <a href="/dashboard" class="btn btn-success">Back to Dashboard</a>
+</div>
+{% endblock %}

@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block body %}
+<div class="box">
+  <h3>Online Exam</h3>
+  <form method="post">
+    {% for q in questions %}
+      <p><b>{{ loop.index }}. {{ q.q }}</b></p>
+      <input type="text" name="q{{ loop.index0 }}" class="form-control" required>
+      <br>
+    {% endfor %}
+    <button class="btn btn-primary">Submit Exam</button>
+  </form>
+</div>
+{% endblock %}

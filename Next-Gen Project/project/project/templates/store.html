@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+<nav>
+    <div class="logo"><strong>SECURE</strong>STORE</div>
+    <div class="user-info">
+        <span>{{ email }}</span> | 
+        <a href="/checkout" style="color:var(--accent-red)">Cart ({{ session['cart']|length }})</a> |
+        <a href="/logout" style="color:white">Logout</a>
+    </div>
+</nav>
+
+<div class="hero" style="text-align:center; padding: 60px 20px; background: linear-gradient(to bottom, #1a1a1a, #0f0f0f);">
+    <h1 style="font-size: 3rem; margin-bottom: 10px;">Military-Grade Hardware</h1>
+    <p style="color: var(--text-gray);">Protected by Passwordless TOTP Technology</p>
+</div>
+
+<div class="product-grid">
+    {% for id, p in products.items() %}
+    <div class="product-card">
+        <div style="font-size: 60px; margin-bottom: 10px; filter: drop-shadow(0 0 10px rgba(255,255,255,0.1));">
+            {% if id == 1 %}💻{% elif id == 2 %}📱{% else %}🔐{% endif %}
+        </div>
+        <h3>{{ p.name }}</h3>
+        <p>{{ p.desc }}</p>
+        <div style="font-size: 1.8rem; font-weight: bold; margin: 20px 0;">${{ p.price }}</div>
+        <a href="{{ url_for('add_to_cart', pid=id) }}" class="btn-buy">Secure Purchase</a>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

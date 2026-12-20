@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block body %}
+<div class="cyber-card" style="text-align: center;">
+    <h2 style="color: #00FFCC; text-transform: uppercase;">Recovery Link Sent</h2>
+    
+    <p style="color: #ffffff; margin: 20px 0;">
+        A recovery link was sent to <b style="color: #00FFCC;">{{ email }}</b>. 
+        Check your inbox or spam to reset your authenticator.
+    </p>
+
+    <a href="/" style="color: #00FFCC; text-decoration: none; border: 1px solid #00FFCC; padding: 10px 20px; border-radius: 5px; display: inline-block; transition: 0.3s;">
+        Back to Home
+    </a>
+</div>
+{% endblock %}

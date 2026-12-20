@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { background: #000; height: 100vh; margin: 0; display: flex; justify-content: center; align-items: center; font-family: sans-serif; }
+        .card { background: rgba(255, 255, 255, 0.03); border: 1px solid #00FFCC; padding: 40px; border-radius: 15px; width: 380px; text-align: center; color: white; }
+        h2 { color: #00FFCC; margin-bottom: 25px; text-transform: uppercase; }
+        input { width: 100%; padding: 12px; margin: 15px 0; border: 1px solid #333; background: #111; color: white; border-radius: 5px; box-sizing: border-box; }
+        button { width: 100%; padding: 12px; border: none; background: #00FFCC; color: #000; font-weight: bold; cursor: pointer; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Recover Account</h2>
+        <form method="POST">
+            <input type="email" name="email" placeholder="Registered email" required>
+            <button type="submit">Send Recovery Link</button>
+        </form>
+    </div>
+</body>
+</html>

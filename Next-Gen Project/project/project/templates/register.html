@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration | CyberStore</title>
+    <style>
+        body { background: #000; color: #fff; font-family: 'Segoe UI', sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .container { background: rgba(10, 10, 10, 0.95); border: 2px solid #00FFCC; padding: 50px; border-radius: 25px; width: 380px; text-align: center; box-shadow: 0 0 30px rgba(0, 255, 204, 0.25); }
+        h2 { color: #00FFCC; text-transform: uppercase; letter-spacing: 4px; margin-bottom: 30px; }
+        .error-msg { color: #ff4444; background: rgba(255, 68, 68, 0.1); padding: 10px; border-radius: 5px; border: 1px solid #ff4444; margin-bottom: 20px; font-size: 0.9em; }
+        input { width: 100%; padding: 15px; margin: 15px 0; background: #1a1a1a; border: 1px solid #333; color: #fff; border-radius: 8px; outline: none; box-sizing: border-box; }
+        button { width: 100%; padding: 15px; background: #00FFCC; color: #000; border: none; border-radius: 8px; font-weight: 800; cursor: pointer; text-transform: uppercase; transition: 0.3s; }
+        button:hover { background: #00ccaa; box-shadow: 0 0 20px #00FFCC; }
+        .links { margin-top: 25px; font-size: 0.9em; }
+        .links a { color: #00FFCC; text-decoration: none; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>REGISTRATION</h2>
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        {% for message in messages %}
+          <div class="error-msg">{{ message }}</div>
+        {% endfor %}
+      {% endif %}
+    {% endwith %}
+    <form method="POST">
+        <input type="email" name="email" placeholder="Enter your email" required>
+        <button type="submit">SEND CONFIRMATION LINK</button>
+    </form>
+    <div class="links">
+        <p>Already verified? <a href="{{ url_for('login') }}">Login Here</a></p>
+        <a href="{{ url_for('home') }}">← Back to Portal</a>
+    </div>
+</div>
+</body>
+</html>

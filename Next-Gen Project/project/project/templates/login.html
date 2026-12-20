@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure Login</title>
+    <style>
+        body { 
+            background: #000; color: #fff; font-family: 'Segoe UI', sans-serif;
+            display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0;
+        }
+        .card {
+            background: rgba(255,255,255,0.03); border: 1px solid rgba(0,255,204,0.3);
+            padding: 40px; border-radius: 15px; width: 380px; text-align: center;
+            backdrop-filter: blur(10px); box-shadow: 0 0 20px rgba(0,255,204,0.2);
+        }
+        .logo-img { width: 100px; filter: drop-shadow(0 0 15px #0096ff); margin-bottom: 20px; }
+        h2 { color: #00FFCC; text-transform: uppercase; letter-spacing: 2px; }
+        input {
+            width: 100%; padding: 12px; margin: 10px 0; border-radius: 5px;
+            border: 1px solid #333; background: #111; color: white; box-sizing: border-box;
+        }
+        button {
+            width: 100%; padding: 12px; border: none; border-radius: 5px;
+            background: #00FFCC; color: #000; font-weight: bold; cursor: pointer; margin-top: 10px;
+        }
+        button:hover { box-shadow: 0 0 15px #00FFCC; }
+        .error { color: #ff4444; margin-top: 10px; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3133/3133130.png" class="logo-img">
+        <h2>Secure Login</h2>
+        <form method="POST">
+            <input type="email" name="email" placeholder="Registered Email" required>
+            <input type="text" name="otp" placeholder="6-Digit OTP" required maxlength="6">
+            <button type="submit">AUTHENTICATE</button>
+        </form>
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}{% for msg in messages %}<p class="error">{{ msg }}</p>{% endfor %}{% endif %}
+        {% endwith %}
+    </div>
+</body>
+</html>

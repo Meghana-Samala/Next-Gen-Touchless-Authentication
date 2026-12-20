@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Recovery Sent</title>
+    <style>
+        body { 
+            background: #000; color: #fff; font-family: 'Segoe UI', sans-serif;
+            display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0;
+        }
+        .cyber-card {
+            background: #141414; border: 2px solid #00FFCC; padding: 50px;
+            border-radius: 15px; width: 450px; text-align: center;
+            box-shadow: 0 0 25px rgba(0, 255, 204, 0.3);
+        }
+        h2 { color: #00FFCC; text-transform: uppercase; margin-bottom: 20px; }
+        b { color: #00FFCC; }
+        .btn-home {
+            display: inline-block; margin-top: 30px; padding: 12px 30px;
+            border: 1px solid #00FFCC; color: #00FFCC; text-decoration: none;
+            border-radius: 5px; font-weight: bold; transition: 0.3s;
+        }
+        .btn-home:hover { background: #00FFCC; color: #000; }
+    </style>
+</head>
+<body>
+    <div class="cyber-card">
+        <h2>confirmation Link Sent</h2>
+        <p>A confirmation link was sent to <b>{{ email }}</b>.</p>
+        <p>Check your VS Code terminal to see the verification link.</p>
+        <a href="/" class="btn-home">Back to Home</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { background: #050505; color: #00ffcc; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; font-family: sans-serif; }
+        .shield { font-size: 80px; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <div class="shield">🛡️</div>
+    <h1>LOGIN SECURE. ✅</h1>
+    <p>Redirecting to store...</p>
+    <script>
+        setTimeout(() => { window.location.href = "{{ url_for('store') }}"; }, 2500);
+    </script>
+</body>
+</html>

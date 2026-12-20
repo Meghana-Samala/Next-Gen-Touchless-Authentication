@@ -1,0 +1,5 @@
+Flask>=2.0
+pyotp
+qrcode[pil]
+Pillow
+python-dotenv

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Passwordless Auth System</title>
+    <style>
+        body { background: #000; color: #fff; font-family: 'Segoe UI', sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .container { text-align: center; }
+        .logo-img { width: 180px; filter: drop-shadow(0 0 20px #0096ff); margin-bottom: 40px; }
+        h1 { color: #00FFCC; text-transform: uppercase; letter-spacing: 5px; text-shadow: 0 0 10px #00FFCC; margin-bottom: 60px; }
+        .grid { display: grid; grid-template-columns: repeat(2, 250px); gap: 20px; }
+        .btn { border: 1px solid #00FFCC; padding: 25px; color: #fff; text-decoration: none; border-radius: 10px; font-weight: bold; transition: 0.3s; background: rgba(255,255,255,0.02); }
+        .btn:hover { background: rgba(0,255,204,0.1); box-shadow: 0 0 20px #00FFCC; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="https://cdn-icons-png.flaticon.com/512/3133/3133130.png" class="logo-img">
+        <h1>Passwordless Authentication System</h1>
+        <div class="grid">
+            <a href="{{ url_for('register') }}" class="btn">REGISTER</a>
+            <a href="{{ url_for('login') }}" class="btn">LOGIN</a>
+            <a href="{{ url_for('recover') }}" class="btn">RECOVER</a>
+            <a href="{{ url_for('enter_secret') }}" class="btn">BACKUP</a>
+        </div>
+    </div>
+</body>
+</html>
